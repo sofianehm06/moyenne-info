@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -29,6 +30,9 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   Future<void> _verifierMaj() async {
+    // La mise à jour propose un APK : uniquement pour l'application Android.
+    if (kIsWeb || defaultTargetPlatform != TargetPlatform.android) return;
+
     final maj = await verifierMiseAJour();
     if (maj == null || !mounted) return;
 

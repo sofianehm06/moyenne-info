@@ -36,6 +36,13 @@ Moyenne Info permet de calculer automatiquement sa moyenne semestrielle et annue
 
 Les APK officiels sont publiés **uniquement** sur la page Releases de ce dépôt.
 
+## 🍎 iPhone / iPad (version web)
+
+1. Ouvre <https://sofianehm06.github.io/moyenne-info/> dans Safari.
+2. Touche **Partager**, puis **Sur l'écran d'accueil**.
+
+Les notes sont enregistrées sur l'appareil, dans le navigateur.
+
 ## 🔐 Vérifier l'authenticité
 
 - Empreinte SHA-256 du certificat de signature : `À COMPLÉTER`
