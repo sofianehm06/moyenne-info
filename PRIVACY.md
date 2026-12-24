@@ -1,60 +1,68 @@
 # Politique de confidentialité — Moyenne Info
 
-**Dernière mise à jour : 18 mai 2026**
+**Dernière mise à jour : 24 décembre 2026**
 
 L'application **Moyenne Info** (« l'application ») est éditée par
 **Odisef** (« nous »). La présente politique décrit comment vos données
 sont gérées lorsque vous utilisez l'application.
 
-## 1. Données collectées
+## 1. Vos notes
 
-L'application **ne collecte aucune donnée personnelle** et **n'envoie aucune
-information vers Internet**.
+Les notes, moyennes et modules que vous saisissez sont enregistrés **sur votre
+appareil** (base de données locale Hive ; dans la version web, le stockage de
+votre navigateur). L'application ne les envoie ni à Odisef ni à un serveur.
 
-Toutes les notes, moyennes et préférences que vous saisissez sont stockées
-**exclusivement et uniquement** sur la mémoire interne de votre appareil
-(via la base de données locale Hive). Ces données :
+Sur Android, si la sauvegarde du système est activée sur votre téléphone, elle
+peut inclure les données de l'application dans votre compte Google.
 
-- ne quittent jamais votre téléphone ;
-- ne sont pas transmises à Odisef, ni à un tiers, ni à un serveur ;
-- ne sont accessibles à aucune autre application ou utilisateur.
+## 2. Connexions à Internet
 
-## 2. Permissions Android demandées
+L'application ne crée pas de compte et n'envoie pas vos notes. Elle se connecte
+toutefois à Internet dans les cas suivants :
 
-L'application ne demande **aucune permission Android** (ni Internet, ni
-contacts, ni localisation, ni stockage externe).
+- **Android** : au démarrage, elle interroge GitHub (`api.github.com`) pour
+  savoir si une nouvelle version existe.
+- **Version web (iPhone, iPad, navigateur)** : la page est hébergée par GitHub
+  Pages et la police de caractères est chargée depuis les serveurs de Google
+  (`fonts.gstatic.com`).
+- **Liens** : lorsque vous touchez un lien dans l'application (portfolio,
+  LinkedIn, GitHub, téléchargement d'une mise à jour), il s'ouvre dans votre
+  navigateur.
 
-L'unique exception concerne la **fonction d'export PDF du bulletin** : pour
-sauvegarder ou partager le PDF généré, le système Android peut demander
-ponctuellement un accès au stockage ou à l'imprimante. Cet accès reste
-contrôlé par vous au moment de l'action et n'est pas conservé.
+Lors de ces connexions, le service contacté reçoit des informations techniques,
+comme votre adresse IP, et les traite selon sa propre politique de
+confidentialité.
 
-## 3. Données de tiers
+## 3. Permissions Android
 
-L'application **n'intègre aucune brique tierce** de pistage publicitaire ou
-d'analyse de comportement (pas de Google Analytics, pas de Firebase, pas
-de SDK tiers de tracking).
+L'application demande uniquement la permission **Internet**. Elle ne demande
+pas l'accès aux contacts, à la localisation ou à vos fichiers.
 
-## 4. Suppression de vos données
+## 4. Publicité et suivi
 
-À tout moment, vous pouvez effacer l'intégralité de vos données :
+L'application n'intègre **aucun outil publicitaire ou d'analyse d'audience**
+(pas de Google Analytics, pas de Firebase, pas de SDK de suivi).
 
-- Via l'application : écran **Paramètres → Réinitialiser**.
-- En désinstallant l'application : toutes les données sont supprimées
-  définitivement avec elle.
+## 5. Suppression de vos données
 
-## 5. Utilisateurs mineurs
+Vous pouvez effacer vos données à tout moment :
+
+- dans l'application : écran **Paramètres → Tout réinitialiser** ;
+- sur Android, en désinstallant l'application ;
+- dans la version web, en effaçant les données du site dans votre navigateur.
+
+## 6. Utilisateurs mineurs
 
 L'application est destinée aux étudiants de l'enseignement supérieur. Elle
 ne cible pas les enfants de moins de 13 ans et ne collecte sciemment aucune
 information les concernant.
 
-## 6. Modifications de cette politique
+## 7. Modifications de cette politique
 
-Toute mise à jour significative de cette politique sera communiquée via la
-fiche Google Play Store et via la date en tête de ce document.
+Toute mise à jour significative de cette politique sera signalée par la
+date en tête de ce document.
 
-## 7. Contact
+## 8. Contact
 
 Pour toute question relative à cette politique :
 
